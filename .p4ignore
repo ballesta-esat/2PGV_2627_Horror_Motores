@@ -1,0 +1,39 @@
+# Git (el proyecto también está en GitHub)
+.git/
+.gitattributes
+
+# Carpetas generadas por Unreal
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.sln
+*.slnx
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+.vsconfig
+
+# Compilados
+*.pdb
+*.obj
+*.o
+*.pch
+*.gch
+
+# Datos de luces generados por mapa
+*_BuiltData.uasset
+
+# Sistema
+Thumbs.db
+Desktop.ini
+.DS_Store
